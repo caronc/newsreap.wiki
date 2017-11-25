@@ -16,3 +16,6 @@ NewsReap was designed to view News Servers from an object oriented point of view
 
 - **[NNTPManager()](Devel/NNTPManager)**: Manages Multiple threaded instances of NNTPConnection() objects. The added complexity of threading requires that an instance of [NNTPSettings()](Devel/NNTPSettings) is passed in as an argument.
 - **[NNTPSettings()](Devel/NNTPSettings)**: Allows the storage of settings to be kept within a YAML file. This object is required to make use of an [NNTPManager()](Devel/NNTPManager) object.
+
+## Hooks
+Hooks allow you to link your code into newsreap and get more control over events that are taking place. [See here for more details](Hooks)
