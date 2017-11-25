@@ -31,14 +31,14 @@ def pre_download(**kwargs):
    # exists to (as a hook), this code would get executed every time
    # a download is about to begin.
 
-   nzb = kwargs.get('nzb')
-   if nzb:
-      print('We've got an NZB-File to work with!')
+   results = kwargs.get('results')
+   if results:
+      print('We've got results to work with!')
 
    pass
 
 @hook(name='post_download')
-def get_subtitles_for_my_favourite_shows(name, path, status, nzb, **kwargs):
+def get_subtitles_for_my_favourite_shows(name, path, status, results, **kwargs):
    """
    There are lots of things to take from this example
       1. i can call the function something different then the hook name
@@ -54,8 +54,8 @@ def get_subtitles_for_my_favourite_shows(name, path, status, nzb, **kwargs):
    if status is True:
       print('Our download was successful!')
 
-   if nzb:
-      print('We've got an NZB-File to work with!')
+   if results:
+      print('We've got results to work with!')
 
 @hook(name='post_download', priority=1)
 def password_checker(name, path, status, nzb, **kwargs):
