@@ -1,4 +1,4 @@
-# Hooks
+# Introduction
 Hooks allow you to define your own callbacks that can be executed at certain parts of the actions newsreap performs.
 
 ## The Decorator
